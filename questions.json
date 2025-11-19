@@ -1,0 +1,354 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Expressions, Its Parts And Its Types",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which expression means “8 subtracted from s”?",
+    "options": [
+      { "text": "8 − s" },
+      { "text": "s − 8" },
+      { "text": "8 + s" },
+      { "text": "s ÷ 8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A movie ticket costs $12. Zara goes to the movies with her cousins.<br> Write an expression for the total cost for all of them.<br> (Use c to represent the number of cousins.)<br>Expression: ______ × (c + ______ )",
+    "input": ["",""],
+    "answer": ["12","1"]
+  },
+  {
+    "questionNo": 3,
+    "question": "What is the coefficient of m in the expression:<br> 9m + 4n + 6?",
+    "options": [
+      { "text": "4" },
+      { "text": "9" },
+      { "text": "1" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What is the power of a in this expression:<br> 2a³b − 5b + 7?",
+    "options": [
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "5" },
+      { "text": "1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "What type of algebraic expression is this?<br> 7x + 3y − 2",
+    "options": [
+      { "text": "Monomial" },
+      { "text": "Binomial" },
+      { "text": "Trinomial" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Simplifying Evaluating Expressions",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Mia is working on an algebraic expression in class.<br> She needs to simplify: 3a × 6b.<br> What will the expression become?",
+    "options": [
+      { "text": "36ab" },
+      { "text": "18ab" },
+      { "text": "18+ab" },
+      { "text": "9ab" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Leo was asked to simplify this expression by combining like terms:<br> 5m² + 3m − m + 7<br> Which of the following is correct?",
+    "options": [
+      { "text": "7m + 7" },
+      { "text": "6m² + 2m + 7" },
+      { "text": "5m² + 2m + 7" },
+      { "text": "7m² + 7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Sophie tried to simplify this: 4k(k + 3).<br> She wrote: 4k + 12<br> What mistake did Sophie make?",
+    "options": [
+      { "text": "She only multiplied variables" },
+      { "text": "She added the numbers instead" },
+      { "text": "She forgot to multiply k × k" },
+      { "text": "She used the wrong operation" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Multiply: (x + 4)(x + 3)",
+    "options": [
+      { "text": "x² + 7x + 12" },
+      { "text": "x² − 7x + 12" },
+      { "text": "x² + x + 12" },
+      { "text": "x² + 4x + 3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Mateo and Aria are solving this: 8r + 5, where r = ½<br> Mateo says: “The answer is 6.”<br> Aria says: “No, it’s 8.”<br> Who is correct?",
+    "options": [
+      { "text": "Mateo" },
+      { "text": "Aria" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 3
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Factorisation",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Write the Highest Common Factor of the terms:<br> y² and 3y",
+    "options": [
+      { "text": "y" },
+      { "text": "3" },
+      { "text": "3y" },
+      { "text": "y²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Noah and Mia are discussing the GCF of 15m and 25m².<br> Noah says: “It’s 15m.” Mia says: “No, it’s 5m.”<br> Who is correct?",
+    "options": [
+      { "text": "Noah" },
+      { "text": "Mia" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Complete the factorisation by writing the missing value:<br> 12 + 18b = ______ (2 + 3b)",
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 4,
+    "question": "Write the missing values:<br> 8n² + 12n = 4n(______ ______ ______)",
+    "input": ["","",""],
+    "answer": ["2n","+","3"]
+  },
+  {
+    "questionNo": 5,
+    "question": "Emma writes 20t + 30 as 10(2t + 3).<br> She says, “The only factor of 20t + 30 is 10.”<br> Is Emma correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Linear Equations",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Emily is finding the value of n which makes the equation true:<br> 6n + 6 = 2(2n + 6). <br>Help her by solving for n.",
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "A train ticket costs a base fare of $20 plus $15 per seat booked.<br> If Emma paid $65, how many seats did she book?",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Liam has $5 less than twice the amount Ava has.<br> Together, they have $55.<br> How much money does Ava have?",
+    "options": [
+      { "text": "$15" },
+      { "text": "$18" },
+      { "text": "$20" },
+      { "text": "$22" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Marco had 5 times as many candies as Luca. If Marco gave 20 candies to Luca, they would both have the same number. How many candies did Luca originally have?<br>______",
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 5,
+    "question": "Noah is 4 years older than his sister Ava.<br> Together, their ages add up to 26 years.<br> What is Noah’s age?<br>______",
+    "input": [""],
+    "answer": ["15"]
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Ratio",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["In a box of crayons, 60% are red and 40% are blue.<br> What is the ratio of red crayons to blue crayons?"],
+    "options": [
+      { "text": "2 : 3" },
+      { "text": "3 : 2" },
+      { "text": "4 : 5" },
+      { "text": "5 : 4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Arrange the ratios 5 : 8, 7 : 10, and 3 : 5 in decreasing order."],
+    "options": [
+      { "text": "7 : 10 > 5 : 8 > 3 : 5" },
+      { "text": "3 : 5 > 7 : 10 > 5 : 8" },
+      { "text": "7 : 10 > 3 : 5 > 5 : 8" },
+      { "text": "3 : 5 > 5 : 8 > 7 : 10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Riya wants to find an equivalent ratio of 2:5<br>She writes the ratio as:<br> Which of the following should go in the blanks?"],
+    "options": [
+      { "text": "× 12" },
+      { "text": "× 8" },
+      { "text": "÷ 12" },
+      { "text": "÷ 16" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["The ratio of red balloons to blue balloons is 5 to 4, and there are 36 blue balloons.<br> How many red balloons are there?"],
+    "options": [
+      { "text": "40" },
+      { "text": "42" },
+      { "text": "45" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["In a garden, there are 8 rose plants and 4 lily plants. <br>How many rose plants must be added so that the ratio of roses to lilies becomes 3 : 1?"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Coordinate Plane",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What are the coordinates of vertex D of the parallelogram?<br> Coordinates of D = (______, ______)"],
+    "input": ["",""],
+    "answer": ["-3","4"],
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["The point (–2, 4) needs to be plotted on the grid. Who placed the point correctly?"],
+    "options": [
+      { "text": "Only Riya" },
+      { "text": "Only Aarav" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["If it takes 3 minutes to walk one block, how long will it take to reach the Library from the Cafeteria? <br><i>Each grid square = 1 block.(Move only up, down, left, or right. Diagonal movement is not allowed.)</i>"],
+    "options": [
+      { "text": "18 minutes" },
+      { "text": "14 minutes" },
+      { "text": "16 minutes" },
+      { "text": "12 minutes" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which object has a negative y-coordinate?"],
+    "options": [
+      { "text": "Pen" },
+      { "text": "Notebook" },
+      { "text": "Eraser" },
+      { "text": "Compass" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["This coordinate plane shows the number of books sold and revenue earned. Which rule best describes how both are changing?"],
+    "options": [
+      { "text": "Books +2 <br> Revenue +4" },
+      { "text": "Books +3 <br> Revenue +6" },
+      { "text": "Books +5 <br> Revenue +10" },
+      { "text": "Books ×2 <br> Revenue ×2" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/9.png"
+  }
+]
+
+                 
+      }
+  ]
+}
